@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340">
+<rect width="800" height="340" fill="#f6f9fc" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#152e47">
+<text x="30" y="39" font-size="23" font-weight="bold">How much search does A* avoid?</text>
+<text x="30" y="66" font-size="16">Reduction in expanded states relative to Dijkstra (%)</text>
+<path d="M190 92V301" stroke="#cbd5e1"/><text x="190" y="322" text-anchor="middle" font-size="14">0%</text>
+<path d="M320 92V301" stroke="#cbd5e1"/><text x="320" y="322" text-anchor="middle" font-size="14">25%</text>
+<path d="M450 92V301" stroke="#cbd5e1"/><text x="450" y="322" text-anchor="middle" font-size="14">50%</text>
+<path d="M580 92V301" stroke="#cbd5e1"/><text x="580" y="322" text-anchor="middle" font-size="14">75%</text>
+<path d="M710 92V301" stroke="#cbd5e1"/><text x="710" y="322" text-anchor="middle" font-size="14">100%</text>
+<text x="30" y="110" font-size="16">Open  12 × 12</text><rect x="190" y="94" width="456.33" height="21" fill="#2563ad" rx="3"/><text x="656.33" y="110" font-size="16">87.8%</text>
+<text x="30" y="143" font-size="16">Open  24 × 24</text><rect x="190" y="127" width="298.58" height="21" fill="#2563ad" rx="3"/><text x="498.58" y="143" font-size="16">57.4%</text>
+<text x="30" y="176" font-size="16">Open  48 × 48</text><rect x="190" y="160" width="280.43" height="21" fill="#2563ad" rx="3"/><text x="480.43" y="176" font-size="16">53.9%</text>
+<text x="30" y="221" font-size="16">Walls  12 × 12</text><rect x="190" y="205" width="447.37" height="21" fill="#087d78" rx="3"/><text x="647.37" y="221" font-size="16">86.0%</text>
+<text x="30" y="254" font-size="16">Walls  24 × 24</text><rect x="190" y="238" width="108.86" height="21" fill="#087d78" rx="3"/><text x="308.86" y="254" font-size="16">20.9%</text>
+<text x="30" y="287" font-size="16">Walls  48 × 48</text><rect x="190" y="271" width="57.61" height="21" fill="#087d78" rx="3"/><text x="257.61" y="287" font-size="16">11.1%</text>
+</g></svg>

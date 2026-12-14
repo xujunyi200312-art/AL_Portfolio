@@ -1,0 +1,15 @@
+{
+  "python": "3.13.16",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "repeats": 5,
+  "step_seconds": 0.6,
+  "quarter_turn_seconds": 1.0,
+  "tiny_exhaustive_paths": 12,
+  "tiny_exhaustive_best_seconds": 3.4,
+  "start_utc": "2026-12-14T16:38:37.640796+00:00",
+  "architecture": "AMD64",
+  "implementation": "CPython",
+  "timer": "time.perf_counter",
+  "cpu_model": "Intel(R) Core(TM) i9-14900HX"
+}
